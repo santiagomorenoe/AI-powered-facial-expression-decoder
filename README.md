@@ -1,8 +1,22 @@
 # MoodMeter 📊🎭 — Decodificador de Expresiones Faciales con IA
 
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![DeepFace](https://img.shields.io/badge/DeepFace-Facial%20Analysis-4B8BBE?style=for-the-badge)](https://github.com/serengil/deepface)
+[![OpenCV](https://img.shields.io/badge/OpenCV-Image%20Processing-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](https://opencv.org/)
+[![TensorFlow%20%2F%20Keras](https://img.shields.io/badge/TensorFlow%20%2F%20Keras-Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![Uvicorn](https://img.shields.io/badge/Uvicorn-ASGI%20Server-4051B5?style=for-the-badge)](https://www.uvicorn.org/)
+[![HTML5](https://img.shields.io/badge/HTML5-Markup-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-Styles-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+
 **MoodMeter** es un playground interactivo y didáctico de visión por computadora diseñado para analizar emociones y microexpresiones faciales en tiempo real. 
 
 Impulsado por **FastAPI** en el backend y la librería de aprendizaje profundo **DeepFace**, el sistema traduce capturas de video en distribuciones de probabilidad emocional usando una **Red Neuronal Convolucional (CNN)** de última generación y despliega un dashboard con estética premium **Glassmorphism en Modo Oscuro** junto con explicaciones conceptuales integradas.
+
+## 📸 
+
+![Captura de pantalla de MoodMeter](capture.png)
 
 ---
 
@@ -90,7 +104,6 @@ Una vez que el servidor reporte estar listo, abre tu navegador en:
 
 ---
 
-## ⚡ Tecnologías Utilizadas
 * **FastAPI** — API de alta velocidad en Python.
 * **DeepFace** — Framework de análisis facial inmersivo.
 * **OpenCV** — Localización y procesamiento espacial del rostro.
